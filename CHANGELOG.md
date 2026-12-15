@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.7.5] - 2026-12-14
+
+### Changed
+
+- Bump tokenizers-clj to 0.11.3.
+
 ## [0.7.4] - 2026-11-16
 
 ### Changed
